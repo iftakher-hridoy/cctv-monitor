@@ -1,0 +1,27 @@
+﻿{
+    "host":  "0.0.0.0",
+    "port":  5000,
+    "secret_key":  "change-this-secret-key",
+    "admin_user":  "admin",
+    "admin_password_sha256":  "PUT_SHA256_HASH_HERE",
+    "cameras":  [
+                    {
+                        "id":  "cam1",
+                        "name":  "HRidoy Home",
+                        "location":  "HRidoy Home",
+                        "source":  "rtsp://user:password@CAMERA_IP:554/Streaming/Channels/101"
+                    },
+                    {
+                        "id":  "cam2",
+                        "name":  "Front_side",
+                        "location":  "Front_side",
+                        "source":  "rtsp://user:password@CAMERA_IP:554/Streaming/Channels/101"
+                    },
+                    {
+                        "id":  "cam3",
+                        "name":  "Main Gate",
+                        "location":  "Main Gate",
+                        "source":  "rtsp://user:password@CAMERA_IP:554/Streaming/Channels/101"
+                    }
+                ]
+}

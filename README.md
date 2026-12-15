@@ -94,10 +94,8 @@ Browser e khulo: **http://localhost:5000**
 
 ## 👨‍💻 Author
 
-**iFTAKHER_HRiDOY**
-Network Engineer • [Blog](http://iftakherhridoy.blogspot.com/)
-
 <p align="center">
-  <sub>Powered by <a href="http://iftakherhridoy.blogspot.com/">iFTAKHER_HRiDOY</a></sub>
+  **iFTAKHER_HRiDOY**
+Network Engineer
+<sub> <a href="http://iftakherhridoy.blogspot.com/">iFTAKHER_HRiDOY</a></sub>
 </p>
-'@ | Set-Content README.md -Encoding utf8
